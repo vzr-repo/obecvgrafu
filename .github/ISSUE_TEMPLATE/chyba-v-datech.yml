@@ -1,0 +1,34 @@
+name: Chyba v datech
+description: Číslo na webu nesedí se skutečností nebo se zdrojem.
+title: "[Data] "
+labels: ["chyba v datech"]
+body:
+  - type: input
+    id: stranka
+    attributes:
+      label: Odkaz na stránku
+      description: Adresa stránky, kde je chybné číslo (např. https://obecvgrafu.cz/obec/ostrava/).
+    validations:
+      required: true
+  - type: input
+    id: ukazatel
+    attributes:
+      label: Obec a ukazatel
+      description: Které obce a kterého čísla se chyba týká (např. Ostrava, příjmy 2024).
+    validations:
+      required: true
+  - type: textarea
+    id: co-nesedi
+    attributes:
+      label: Co nesedí
+      description: Co je na webu a co by tam podle vás mělo být.
+    validations:
+      required: true
+  - type: input
+    id: zdroj
+    attributes:
+      label: Zdroj správného údaje
+      description: Odkaz na dokument nebo data, kde je správné číslo (nepovinné, ale hodně pomůže).
+  - type: markdown
+    attributes:
+      value: "Hlášení je veřejné. Nepište sem osobní údaje (svoje ani cizí)."

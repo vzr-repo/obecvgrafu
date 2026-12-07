@@ -1,0 +1,16 @@
+name: Nápad
+description: Co by na webu mělo být, nebo jak něco udělat srozumitelněji.
+title: "[Nápad] "
+labels: ["nápad"]
+body:
+  - type: textarea
+    id: napad
+    attributes:
+      label: Nápad
+      description: Co by vám pomohlo a k čemu byste to použili.
+    validations:
+      required: true
+  - type: input
+    id: stranka
+    attributes:
+      label: Odkaz na stránku (nepovinné)

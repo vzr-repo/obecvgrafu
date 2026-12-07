@@ -1,0 +1,26 @@
+name: Chyba webu
+description: Něco nefunguje, špatně se zobrazuje nebo je odkaz rozbitý.
+title: "[Web] "
+labels: ["chyba webu"]
+body:
+  - type: input
+    id: stranka
+    attributes:
+      label: Odkaz na stránku
+    validations:
+      required: true
+  - type: textarea
+    id: popis
+    attributes:
+      label: Co se stalo
+      description: Co jste dělali, co jste čekali a co se stalo místo toho. Snímek obrazovky pomůže.
+    validations:
+      required: true
+  - type: input
+    id: zarizeni
+    attributes:
+      label: Zařízení a prohlížeč
+      description: Např. telefon Android, Chrome.
+  - type: markdown
+    attributes:
+      value: "Hlášení je veřejné. Nepište sem osobní údaje (svoje ani cizí)."
